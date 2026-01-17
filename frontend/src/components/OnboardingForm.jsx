@@ -153,13 +153,13 @@ const OnboardingForm = () => {
           <span className="text-sm font-medium text-gray-700">
             Paso {currentStep} de {totalSteps}
           </span>
-          <span className="text-sm font-medium text-teal-primary">
+          <span className="text-sm font-medium text-forest-green">
             {Math.round(progress)}%
           </span>
         </div>
         <div className="w-full bg-gray-200 rounded-full h-2">
           <div
-            className="bg-teal-primary h-2 rounded-full transition-all duration-300"
+            className="bg-forest-green h-2 rounded-full transition-all duration-300"
             style={{ width: `${progress}%` }}
           />
         </div>
@@ -202,21 +202,21 @@ const OnboardingForm = () => {
             <button
               onClick={handleBack}
               disabled={currentStep === 1}
-              className="px-6 py-3 border-2 border-teal-primary text-teal-primary rounded-lg font-medium hover:bg-teal-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              className="px-6 py-3 border-2 border-forest-green text-forest-green rounded-lg font-medium hover:bg-cream transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
             >
               Anterior
             </button>
             {currentStep < totalSteps ? (
               <button
                 onClick={handleNext}
-                className="px-6 py-3 bg-teal-primary hover:bg-teal-dark text-white rounded-lg font-medium transition-colors"
+                className="px-6 py-3 bg-forest-green hover:bg-forest-dark text-white rounded-lg font-medium transition-colors"
               >
                 Siguiente
               </button>
             ) : (
               <button
                 onClick={handleSubmit}
-                className="px-6 py-3 bg-teal-primary hover:bg-teal-dark text-white rounded-lg font-medium transition-colors"
+                className="px-6 py-3 bg-forest-green hover:bg-forest-dark text-white rounded-lg font-medium transition-colors"
               >
                 Generar Plan
               </button>
@@ -228,7 +228,7 @@ const OnboardingForm = () => {
       {/* Loading State */}
       {loading && (
         <div className="bg-white rounded-xl shadow-sm p-12 text-center">
-          <FaSpinner className="text-5xl text-teal-primary animate-spin mx-auto mb-4" />
+          <FaSpinner className="text-5xl text-forest-green animate-spin mx-auto mb-4" />
           <h3 className="text-xl font-bold text-gray-800 mb-2">Generando Plan Nutricional</h3>
           <p className="text-gray-600">Por favor espera mientras procesamos los cálculos...</p>
         </div>
@@ -262,7 +262,7 @@ const OnboardingForm = () => {
                 estado_fisiologico: 'Ninguno',
               });
             }}
-            className="px-6 py-3 bg-teal-primary hover:bg-teal-dark text-white rounded-lg font-medium transition-colors"
+            className="px-6 py-3 bg-forest-green hover:bg-forest-dark text-white rounded-lg font-medium transition-colors"
           >
             Generar Nuevo Plan
           </button>

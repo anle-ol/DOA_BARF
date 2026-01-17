@@ -19,8 +19,8 @@ const Step2_PhysicalEval = ({ data, onChange, errors }) => {
   return (
     <div className="bg-white rounded-xl shadow-sm p-6">
       <div className="flex items-center space-x-2 mb-6">
-        <div className="bg-teal-50 p-2 rounded-lg">
-          <FaWalking className="text-teal-primary" />
+        <div className="bg-cream p-2 rounded-lg">
+          <FaWalking className="text-forest-green" />
         </div>
         <h2 className="text-xl font-bold text-gray-800">Evaluación Física</h2>
       </div>
@@ -39,8 +39,8 @@ const Step2_PhysicalEval = ({ data, onChange, errors }) => {
                 onClick={() => onChange({ ...data, bcs: option.value })}
                 className={`p-4 border-2 rounded-lg transition-all text-center ${
                   data.bcs === option.value
-                    ? 'border-teal-primary bg-teal-50 shadow-md'
-                    : 'border-gray-300 hover:border-teal-300 hover:bg-gray-50'
+                    ? 'border-forest-green bg-cream shadow-md'
+                    : 'border-gray-300 hover:border-forest-light hover:bg-gray-50'
                 }`}
               >
                 <div className="text-2xl font-bold mb-1">{option.value}</div>
@@ -69,11 +69,11 @@ const Step2_PhysicalEval = ({ data, onChange, errors }) => {
                   onClick={() => onChange({ ...data, estilo_vida: option.value })}
                   className={`p-6 border-2 rounded-lg transition-all text-center ${
                     data.estilo_vida === option.value
-                      ? 'border-teal-primary bg-teal-50 shadow-md'
-                      : 'border-gray-300 hover:border-teal-300 hover:bg-gray-50'
+                      ? 'border-forest-green bg-cream shadow-md'
+                      : 'border-gray-300 hover:border-forest-light hover:bg-gray-50'
                   }`}
                 >
-                  <Icon className="text-3xl mx-auto mb-3 text-teal-primary" />
+                  <Icon className="text-3xl mx-auto mb-3 text-forest-green" />
                   <div className="font-bold text-gray-800 mb-1">{option.value}</div>
                   <div className="text-xs text-gray-500 mb-2">K = {option.k}</div>
                   <div className="text-xs text-gray-600">{option.desc}</div>

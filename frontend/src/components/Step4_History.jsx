@@ -11,8 +11,8 @@ const Step4_History = ({ data, onChange, errors }) => {
   return (
     <div className="bg-white rounded-xl shadow-sm p-6">
       <div className="flex items-center space-x-2 mb-6">
-        <div className="bg-teal-50 p-2 rounded-lg">
-          <FaUtensils className="text-teal-primary" />
+        <div className="bg-cream p-2 rounded-lg">
+          <FaUtensils className="text-forest-green" />
         </div>
         <h2 className="text-xl font-bold text-gray-800">Historial de Dieta</h2>
       </div>
@@ -30,8 +30,8 @@ const Step4_History = ({ data, onChange, errors }) => {
                 onClick={() => onChange({ ...data, dieta_actual: dieta.value })}
                 className={`p-6 border-2 rounded-lg transition-all text-center ${
                   data.dieta_actual === dieta.value
-                    ? 'border-teal-primary bg-teal-50 shadow-md'
-                    : 'border-gray-300 hover:border-teal-300 hover:bg-gray-50'
+                    ? 'border-forest-green bg-cream shadow-md'
+                    : 'border-gray-300 hover:border-forest-light hover:bg-gray-50'
                 }`}
               >
                 <div className="text-4xl mb-3">{dieta.icon}</div>

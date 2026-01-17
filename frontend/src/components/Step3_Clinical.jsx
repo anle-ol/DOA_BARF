@@ -47,8 +47,8 @@ const Step3_Clinical = ({ data, onChange, errors }) => {
   return (
     <div className="bg-white rounded-xl shadow-sm p-6">
       <div className="flex items-center space-x-2 mb-6">
-        <div className="bg-teal-50 p-2 rounded-lg">
-          <FaHeartbeat className="text-teal-primary" />
+        <div className="bg-cream p-2 rounded-lg">
+          <FaHeartbeat className="text-forest-green" />
         </div>
         <h2 className="text-xl font-bold text-gray-800">Datos Clínicos</h2>
       </div>
@@ -69,8 +69,8 @@ const Step3_Clinical = ({ data, onChange, errors }) => {
                   onClick={() => togglePatologia(patologia)}
                   className={`p-3 border-2 rounded-lg transition-all text-left ${
                     seleccionada
-                      ? 'border-teal-primary bg-teal-50 font-medium'
-                      : 'border-gray-300 hover:border-teal-300 hover:bg-gray-50'
+                      ? 'border-forest-green bg-cream font-medium'
+                      : 'border-gray-300 hover:border-forest-light hover:bg-gray-50'
                   }`}
                 >
                   {patologia}
@@ -95,8 +95,8 @@ const Step3_Clinical = ({ data, onChange, errors }) => {
                   onClick={() => toggleAlergia('carnes', carne)}
                   className={`px-4 py-2 rounded-full border-2 transition-all ${
                     seleccionada
-                      ? 'bg-teal-primary text-white border-teal-primary'
-                      : 'bg-white text-gray-700 border-gray-300 hover:border-teal-300'
+                      ? 'bg-forest-green text-white border-forest-green'
+                      : 'bg-white text-gray-700 border-gray-300 hover:border-forest-light'
                   }`}
                 >
                   {carne}
@@ -121,8 +121,8 @@ const Step3_Clinical = ({ data, onChange, errors }) => {
                   onClick={() => toggleAlergia('frutas', fruta)}
                   className={`px-4 py-2 rounded-full border-2 transition-all ${
                     seleccionada
-                      ? 'bg-teal-primary text-white border-teal-primary'
-                      : 'bg-white text-gray-700 border-gray-300 hover:border-teal-300'
+                      ? 'bg-forest-green text-white border-forest-green'
+                      : 'bg-white text-gray-700 border-gray-300 hover:border-forest-light'
                   }`}
                 >
                   {fruta}
@@ -147,8 +147,8 @@ const Step3_Clinical = ({ data, onChange, errors }) => {
                   onClick={() => toggleAlergia('vegetales', vegetal)}
                   className={`px-4 py-2 rounded-full border-2 transition-all ${
                     seleccionada
-                      ? 'bg-teal-primary text-white border-teal-primary'
-                      : 'bg-white text-gray-700 border-gray-300 hover:border-teal-300'
+                      ? 'bg-forest-green text-white border-forest-green'
+                      : 'bg-white text-gray-700 border-gray-300 hover:border-forest-light'
                   }`}
                 >
                   {vegetal}
