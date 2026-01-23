@@ -1,15 +1,8 @@
 import React from 'react';
-import Layout from './components/Layout';
-import WelcomeBanner from './components/WelcomeBanner';
-import OnboardingForm from './components/OnboardingForm';
+import LandingPage from './components/LandingPage';
 
 function App() {
-  return (
-    <Layout>
-      <WelcomeBanner userName="Usuario" />
-      <OnboardingForm />
-    </Layout>
-  );
+  return <LandingPage />;
 }
 
 export default App;
